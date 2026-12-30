@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>X-Linux для MacBook Pro с чипом T2</title>
+<meta name="description" content="Готовый Linux для MacBook Pro с чипом T2: звук, микрофон и Touch Bar уже настроены.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='17' fill='%238a6bf5'/><text x='32' y='46' font-size='40' font-weight='700' font-family='sans-serif' text-anchor='middle' fill='white'>X</text></svg>">
+<style>
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{color:#eef0ff;background:#0d1024;font:17px/1.6 Inter,"Noto Sans",system-ui,sans-serif;overflow-x:hidden}
+.top{background:radial-gradient(60vw 60vw at 5% -10%,#4b5cff77,transparent),radial-gradient(60vw 60vw at 100% 60%,#c04bd855,transparent)}
+.w{width:min(1040px,100% - 40px);margin:auto}
+header{padding:72px 0 64px;text-align:center}
+.logo{width:92px;height:92px;margin:0 auto 22px;border-radius:26px;display:grid;place-items:center;font-size:52px;font-weight:700;background:linear-gradient(135deg,#6d7bff,#d25be0)}
+h1{font-size:clamp(40px,7vw,68px);line-height:1.1}
+h2{font-size:clamp(26px,4vw,36px);line-height:1.2;margin-bottom:22px}
+h3{font-size:19px;margin-bottom:4px}
+p,li{color:#c3c7ea}
+header>p{max-width:52ch;margin:16px auto 28px}
+.btn{display:inline-block;padding:15px 34px;border-radius:16px;font-weight:600;font-size:18px;color:#fff;text-decoration:none;background:linear-gradient(120deg,#5f6df5,#a947d8)}
+.btn:hover{filter:brightness(1.12)}
+a:focus-visible,summary:focus-visible{outline:3px solid #aab4ff;outline-offset:3px}
+.note{font-size:15px;margin-top:14px}
+img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid #ffffff2b}
+header img{margin-top:48px}
+section{padding:64px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px 40px}
+.pics{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin-top:44px}
+ol{padding-left:24px;display:grid;gap:18px}
+li::marker{color:#aab4ff;font-weight:700}
+li b{color:#fff}
+.warn{margin-top:32px;padding:20px 24px;border-radius:16px;background:#ffb4ae14;border:1px solid #ffb4ae55}
+code{font:14px/1.5 "JetBrains Mono",ui-monospace,monospace;overflow-wrap:anywhere;color:#dfe2ff}
+a{color:#b9c1ff}
+footer{padding:32px 0 48px;border-top:1px solid #ffffff1c;font-size:15px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="top"><header class="w">
+<div class="logo" aria-hidden="true">X</div>
+<h1>X-Linux</h1>
+<p>Готовый Linux для MacBook Pro с чипом T2. Звук, микрофон и Touch Bar настроены заранее.</p>
+<a class="btn" href="https://drive.proton.me/urls/Z739PXM430#BV3v5uwA7Bdt">Скачать ISO</a>
+<p class="note">Версия 2026.12.31, 2,4 ГБ. Бесплатно. Откроется Proton Drive, там нажми «Скачать».</p>
+<img src="img/desktop.png" width="1280" height="800" alt="Рабочий стол X-Linux с открытым меню Wi-Fi и Bluetooth">
+</header></div>
+<main class="w">
+<section>
+<h2>Что внутри</h2>
+<div class="grid">
+<div><h3>Звук</h3><p>Профиль для динамиков MacBook Pro 13: бас, широкое стерео и чистый голос.</p></div>
+<div><h3>Микрофон</h3><p>Усиление и подавление шума работают сразу после установки.</p></div>
+<div><h3>Touch Bar</h3><p>Анимированная панель, а на экране входа обычные клавиши.</p></div>
+<div><h3>Wi-Fi и Bluetooth</h3><p>Одно меню в верхней панели для сетей и устройств.</p></div>
+<div><h3>Установка в окне</h3><p>Рядом с macOS или на весь диск. Команды вводить не нужно.</p></div>
+<div><h3>Основа</h3><p>Arch Linux и Hyprland. Firefox и Telegram уже стоят.</p></div>
+</div>
+<div class="pics">
+<img src="img/login.png" width="1280" height="800" alt="Экран входа X-Linux">
+<img src="img/terminal.png" width="1280" height="800" alt="Терминал в X-Linux">
+</div>
+</section>
+<section>
+<h2>Какой Mac подойдёт</h2>
+<p>Система сделана на MacBook Pro 13 (2018 и 2019, модель MacBookPro15,2). Профили звука и микрофона включаются только на ней. На других Mac с чипом T2 система не проверялась. Mac с M1 и новее не подходят.</p>
+</section>
+<section>
+<h2>Как установить</h2>
+<ol>
+<li><b>Сохрани важные файлы</b> на другой диск или в облако.</li>
+<li><b>Запиши ISO на флешку</b> от 4 ГБ, например через <a href="https://etcher.balena.io/">balenaEtcher</a>. Всё, что было на флешке, сотрётся.</li>
+<li><b>Для установки рядом с macOS</b> освободи место в Дисковой утилите: создай раздел от 20 ГБ.</li>
+<li><b>Разреши загрузку с флешки.</b> Включи Mac с зажатыми Command и R, открой «Утилиты», затем «Утилиту безопасной загрузки». Выбери «Функции безопасности отключены» и разреши загрузку с внешних носителей.</li>
+<li><b>Загрузись с флешки.</b> Включи Mac с зажатой клавишей Option и выбери EFI Boot.</li>
+<li><b>Открой установку X-Linux</b> и следуй шагам в окне. Подключи зарядку и не вынимай флешку до конца.</li>
+</ol>
+<div class="warn"><h3>Перед установкой на весь диск</h3><p>Этот вариант удаляет macOS и все файлы. Заранее сделай загрузочную флешку с macOS, чтобы можно было вернуться.</p></div>
+</section>
+<section>
+<h2>Проверка файла</h2>
+<p>Контрольная сумма SHA-256. Если у скачанного файла она другая, скачай его заново.</p>
+<p><code>95de7d6e11c53db05a0d6e14a2e19c24eb3f577dbadfcc79712fab9745e78669</code></p>
+</section>
+</main>
+<footer><div class="w"><p>X-Linux это независимый проект. Он не связан с Apple и Arch Linux. Устанавливаешь на свой риск.</p></div></footer>
+</body>
+</html>
